@@ -1,1 +1,0 @@
-Welcome to the Stanford-CS-106A wiki!
