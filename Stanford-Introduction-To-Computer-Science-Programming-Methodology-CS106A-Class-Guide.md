@@ -13,5 +13,5 @@ This is a guide for anyone who is interested in learning computer science throug
 
 ## Suggested Assignments Week 2
 * Watch Lecture 3: [http://see.stanford.edu/see/lecturelist.aspx?coll=824a47e1-135f-4508-a5aa-866adcae1111](http://see.stanford.edu/see/lecturelist.aspx?coll=824a47e1-135f-4508-a5aa-866adcae1111) 
-* Complete Problems 2 and 3 of the first assignment: [http://see.stanford.edu/see/materials/icspmcs106a/assignments.aspx](http://see.stanford.edu/see/materials/icspmcs106a/assignments.aspx). If you're really stuck, examples of possible solutions for Assignment  1 are located here: [https://github.com/NatashaMurashev/Stanford-CS-106A/blob/master/Assignment1/CollectNewspaperKarel.java](https://github.com/NatashaMurashev/Stanford-CS-106A/blob/master/Assignment1/CollectNewspaperKarel.java)
+* Complete Problems 2 and 3 of the first assignment: [http://see.stanford.edu/see/materials/icspmcs106a/assignments.aspx](http://see.stanford.edu/see/materials/icspmcs106a/assignments.aspx). If you're really stuck, examples of possible solutions for Assignment  1 are located here: [https://github.com/NatashaMurashev/Stanford-CS-106A/blob/master/Assignment1](https://github.com/NatashaMurashev/Stanford-CS-106A/blob/master/Assignment1)
 
