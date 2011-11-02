@@ -16,8 +16,11 @@ This is a guide for anyone who is interested in learning computer science throug
 * Complete Problems 3 and 4 of the first assignment: [http://see.stanford.edu/see/materials/icspmcs106a/assignments.aspx](http://see.stanford.edu/see/materials/icspmcs106a/assignments.aspx). If you're really stuck, examples of possible solutions for Assignment  1 are located here: [https://github.com/NatashaMurashev/Stanford-CS-106A/blob/master/Assignment1](https://github.com/NatashaMurashev/Stanford-CS-106A/blob/master/Assignment1)
 
 ## Suggested Assignments Week 3
+* Complete section Assignment 1: [http://see.stanford.edu/materials/icspmcs106a/10-section-handout-1.pdf](http://see.stanford.edu/materials/icspmcs106a/10-section-handout-1.pdf). 
+Here are instructions for setting it up: [http://natashatherobot.wordpress.com/2011/10/30/karel-defends-democracy-assignment-and-solution/](http://natashatherobot.wordpress.com/2011/10/30/karel-defends-democracy-assignment-and-solution/) . This is the last Karel the Robot assignment and should be simple if you figured out all the other ones :)
+* Watch Lectures 4, 5, 6, 7: [http://see.stanford.edu/see/lecturelist.aspx?coll=824a47e1-135f-4508-a5aa-866adcae1111](http://see.stanford.edu/see/lecturelist.aspx?coll=824a47e1-135f-4508-a5aa-866adcae1111)
+* Complete problems 1 and 2 of Assignment 2: [http://see.stanford.edu/materials/icspmcs106a/13-assignment-2-simple-java.pdf](http://see.stanford.edu/materials/icspmcs106a/13-assignment-2-simple-java.pdf)
 
-### Suggested Assignments Week 4
-
+## Suggested Assignments Week 4
 * Complete problems 3-6 of Assignment 2: [http://see.stanford.edu/materials/icspmcs106a/13-assignment-2-simple-java.pdf](http://see.stanford.edu/materials/icspmcs106a/13-assignment-2-simple-java.pdf)
 
