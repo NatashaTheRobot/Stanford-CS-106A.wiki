@@ -20,6 +20,7 @@ This is a guide for anyone who is interested in learning computer science throug
 * Watch Lectures 4, 5, 6, 7: [http://see.stanford.edu/see/lecturelist.aspx?coll=824a47e1-135f-4508-a5aa-866adcae1111](http://see.stanford.edu/see/lecturelist.aspx?coll=824a47e1-135f-4508-a5aa-866adcae1111)
 * Complete problems 1 and 2 of Assignment 2: [http://see.stanford.edu/materials/icspmcs106a/13-assignment-2-simple-java.pdf](http://see.stanford.edu/materials/icspmcs106a/13-assignment-2-simple-java.pdf)
 
+
 ## Suggested Assignments Week 4
 * Complete problems 3-6 of Assignment 2: [http://see.stanford.edu/materials/icspmcs106a/13-assignment-2-simple-java.pdf](http://see.stanford.edu/materials/icspmcs106a/13-assignment-2-simple-java.pdf)
 
