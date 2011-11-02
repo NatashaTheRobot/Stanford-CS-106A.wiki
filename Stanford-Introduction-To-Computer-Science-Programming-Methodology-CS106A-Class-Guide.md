@@ -24,6 +24,8 @@ Here are instructions for setting it up: [http://natashatherobot.wordpress.com/2
 
 ## Suggested Assignments Week 4
 * Complete problems 3-6 of Assignment 2: [http://see.stanford.edu/materials/icspmcs106a/13-assignment-2-simple-java.pdf](http://see.stanford.edu/materials/icspmcs106a/13-assignment-2-simple-java.pdf)
+
+## Suggested Assignments Week 5
 * Watch the rest of Lecture 7
 * Complete Section Assignment 2: [http://see.stanford.edu/materials/icspmcs106a/15-section-handout-2.pdf](http://see.stanford.edu/materials/icspmcs106a/15-section-handout-2.pdf) - you can create a Class by clicking on the C+ button in the green circle in Eclipse. 
 
