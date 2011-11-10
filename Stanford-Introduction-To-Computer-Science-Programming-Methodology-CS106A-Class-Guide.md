@@ -28,5 +28,11 @@ Here are instructions for setting it up: [http://natashatherobot.wordpress.com/2
 ## Suggested Assignments Week 5
 * Complete Section Assignment 2: [http://see.stanford.edu/materials/icspmcs106a/15-section-handout-2.pdf](http://see.stanford.edu/materials/icspmcs106a/15-section-handout-2.pdf) - you can create a Class by clicking on the C+ button in the green circle in Eclipse. 
 * Watch the rest of Lecture 7
+* Watch Lectures 8 and 9
+* Set up the Bricks in Assignment 3
+
+## Suggested Assignments Week 6
+* Watch Lectures 10 and 11
+* Complete Assignment 3
 
 
