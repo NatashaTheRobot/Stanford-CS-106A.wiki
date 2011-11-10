@@ -15,6 +15,7 @@ This is a guide for anyone who is interested in learning computer science throug
 ## Suggested Assignments Week 2
 * Watch Lecture 3: [http://see.stanford.edu/see/lecturelist.aspx?coll=824a47e1-135f-4508-a5aa-866adcae1111](http://see.stanford.edu/see/lecturelist.aspx?coll=824a47e1-135f-4508-a5aa-866adcae1111) 
 * Complete Problems 3 and 4 of the first assignment: [http://see.stanford.edu/see/materials/icspmcs106a/assignments.aspx](http://see.stanford.edu/see/materials/icspmcs106a/assignments.aspx). If you're really stuck, examples of possible solutions for Assignment  1 are located here: [https://github.com/NatashaMurashev/Stanford-CS-106A/blob/master/Assignment1](https://github.com/NatashaMurashev/Stanford-CS-106A/blob/master/Assignment1)
+* Extra Credit: Post your answers on Github. If you have a mac, simply download [Github for Mac](http://mac.github.com/) and sync your folder where you keep your assignments with github by creating a "new repository". It will automatically detect any changes you make to the folder (adding new assignments / answers for example), which you'll be able to commit and sync as well. Here is how to set up git for windows: [http://help.github.com/win-set-up-git/](http://help.github.com/win-set-up-git/). You might need to use your terminal to get this fully set up. Ask your developer friends for help if you need to!
 
 ## Suggested Assignments Week 3
 * Complete section Assignment 1: [http://see.stanford.edu/materials/icspmcs106a/10-section-handout-1.pdf](http://see.stanford.edu/materials/icspmcs106a/10-section-handout-1.pdf). 
