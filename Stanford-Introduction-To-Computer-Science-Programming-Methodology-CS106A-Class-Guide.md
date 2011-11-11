@@ -38,7 +38,7 @@ Here are instructions for setting it up: [http://natashatherobot.wordpress.com/2
 
 ## Suggested Assignments Week 6
 * Watch Lecture 7
-* Create a paddle and a bouncing ball in Assignment 3
+* Create a paddle and a bouncing ball in [Assignment 3](http://see.stanford.edu/materials/icspmcs106a/19-assignment-3-breakout.pdf)
 
 ## Suggested Assignments Week 8
 * Complete [Assignment 3](http://see.stanford.edu/materials/icspmcs106a/19-assignment-3-breakout.pdf)
