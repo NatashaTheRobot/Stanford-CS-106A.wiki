@@ -41,6 +41,6 @@ Here are instructions for setting it up: [http://natashatherobot.wordpress.com/2
 * Create a paddle and a bouncing ball in Assignment 3
 
 ## Suggested Assignments Week 8
-* Complete Assignment 3
+* Complete [Assignment 3](http://see.stanford.edu/materials/icspmcs106a/19-assignment-3-breakout.pdf)
 
 
