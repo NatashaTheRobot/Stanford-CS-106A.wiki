@@ -29,14 +29,18 @@ Here are instructions for setting it up: [http://natashatherobot.wordpress.com/2
 ## Suggested Assignments Week 5
 * Complete Section Assignment 2: [http://see.stanford.edu/materials/icspmcs106a/15-section-handout-2.pdf](http://see.stanford.edu/materials/icspmcs106a/15-section-handout-2.pdf) - you can create a Class by clicking on the C+ button in the green circle in Eclipse. 
 * Watch the rest of Lecture 7
-* Watch Lectures 8 and 9
-* Set up the Bricks in Assignment 3
+* Watch Lectures 8
+* Set up the Bricks in [Assignment 3](http://see.stanford.edu/materials/icspmcs106a/19-assignment-3-breakout.pdf)
 
 ## Suggested Assignments Week 6
-* Watch Lectures 10 and 11
-* Create a paddle and a bouncing ball in Assignment 3
+* Watch Lectures 9 and 10
+* Complete [Section Assignment 3](http://see.stanford.edu/materials/icspmcs106a/20-section-handout-3.pdf)
 
 ## Suggested Assignments Week 7
+* Watch Lectures 11
+* Create a paddle and a bouncing ball in Assignment 3
+
+## Suggested Assignments Week 8
 * Complete Assignment 3
 
 
