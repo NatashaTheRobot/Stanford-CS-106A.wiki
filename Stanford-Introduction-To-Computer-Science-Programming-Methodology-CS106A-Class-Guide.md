@@ -40,10 +40,22 @@ Here are instructions for setting it up: [http://natashatherobot.wordpress.com/2
 * Complete [Section Assignment 3](http://see.stanford.edu/materials/icspmcs106a/20-section-handout-3.pdf)
 
 ## Suggested Assignments Week 8
-* Watch Lecture 7
+* Watch Lecture 11
 * Create a paddle and a bouncing ball in [Assignment 3](http://see.stanford.edu/materials/icspmcs106a/19-assignment-3-breakout.pdf)
 
 ## Suggested Assignments Week 9
 * Complete [Assignment 3](http://see.stanford.edu/materials/icspmcs106a/19-assignment-3-breakout.pdf)
 
+## Suggested Assignments Week 10
+* Watch Lectures 12 and 13
+* Complete [Section Assignment 4](http://see.stanford.edu/materials/icspmcs106a/24-section-handout-4.pdf) 
 
+## Suggested Assignments Week 11
+* Watch Lecture 14
+* Complete Part 1 of [Assignment 4 - the Hangman Game](http://see.stanford.edu/materials/icspmcs106a/27-assignment-4-hangman.pdf). 
+
+## Suggested Assignment Week 12
+* Complete Part 2 of [Assignment 4 - the Hangman Game](http://see.stanford.edu/materials/icspmcs106a/27-assignment-4-hangman.pdf). 
+
+## Suggested Assignment Week 13
+* Complete [Midterm Problems](http://see.stanford.edu/materials/icspmcs106a/28-practice-midterm.pdf)
