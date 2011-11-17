@@ -59,3 +59,7 @@ Here are instructions for setting it up: [http://natashatherobot.wordpress.com/2
 
 ## Suggested Assignment Week 13
 * Complete [Midterm Problems](http://see.stanford.edu/materials/icspmcs106a/28-practice-midterm.pdf)
+
+## Suggested Assignments Week 14
+* Watch Lectures 15 and 16
+* Finish Part 3 of [Assignment 4 - the Hangman Game](http://see.stanford.edu/materials/icspmcs106a/27-assignment-4-hangman.pdf). 
