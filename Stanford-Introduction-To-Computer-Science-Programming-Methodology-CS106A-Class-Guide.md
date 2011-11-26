@@ -63,3 +63,25 @@ Here are instructions for setting it up: [http://natashatherobot.wordpress.com/2
 ## Suggested Assignments Week 14
 * Watch Lectures 15 and 16
 * Finish Part 3 of [Assignment 4 - the Hangman Game](http://see.stanford.edu/materials/icspmcs106a/27-assignment-4-hangman.pdf). 
+
+## Suggested Assignments Week 15
+* Complete [Section Assignment 5](http://see.stanford.edu/materials/icspmcs106a/30-section-handout-5.pdf)
+* Watch Lecture 17 and 18
+* Complete [Section Assignment 6](http://see.stanford.edu/materials/icspmcs106a/34-section-handout-6.pdf)
+
+## Suggested Assignments Week 16 
+* Start working on [Assignment 5 - Yahtzee!](http://see.stanford.edu/materials/icspmcs106a/35-assignment-5-yahtzee.pdf)
+
+## Suggested Assignments Week 17
+* Finish working on [Assignment 5 - Yahtzee!](http://see.stanford.edu/materials/icspmcs106a/35-assignment-5-yahtzee.pdf)
+
+## Suggested Assignments Week 18
+* Watch Lecture 19, 20, and 21
+* Complete [Section Assignment 7](http://see.stanford.edu/materials/icspmcs106a/38-section-handout-7.pdf)
+
+## Suggested Assignments Week 19
+* Watch Lecture 22
+* Complete parts 1 and 2 of [Assignment 6 - NameSurfer](http://see.stanford.edu/materials/icspmcs106a/39-assignment-6-name-surfer.pdf)
+
+## Suggested Assignments Week 20
+* Finish [Assignment 6 - NameSurfer](http://see.stanford.edu/materials/icspmcs106a/39-assignment-6-name-surfer.pdf)
