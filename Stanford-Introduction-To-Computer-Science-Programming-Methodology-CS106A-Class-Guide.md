@@ -85,3 +85,7 @@ Here are instructions for setting it up: [http://natashatherobot.wordpress.com/2
 
 ## Suggested Assignments Week 20
 * Finish [Assignment 6 - NameSurfer](http://see.stanford.edu/materials/icspmcs106a/39-assignment-6-name-surfer.pdf)
+
+## Suggested Assignments Week 21
+* Lecture 23 is taught by the TA, and he's unfortunately not good at teaching. The material from this class is also not on assignments or in tests. So I recommend you skip it and just look up how to do binary searches and sorting in the book / online. 
+* Watch lecture 24 and 25
