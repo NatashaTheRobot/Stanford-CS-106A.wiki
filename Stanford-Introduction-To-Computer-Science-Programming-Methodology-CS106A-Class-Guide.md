@@ -1,4 +1,4 @@
-This is a guide for anyone who is interested in learning computer science through the free online Stanford Introduction To Computer Science Programming Methodology CS106A Class. 
+This is a guide for anyone who is interested in learning computer science through the free online [Stanford Introduction To Computer Science Programming Methodology CS106A Class](http://see.stanford.edu/see/courseinfo.aspx?coll=824a47e1-135f-4508-a5aa-866adcae1111). The lectures and assignments are broken up so someone with a full-time job will be able to complete these on the side during the week. 
 
 ## How To Get Started
 * All the course materials are online and free! Here is the link to the course page: [http://see.stanford.edu/see/courseinfo.aspx?coll=824a47e1-135f-4508-a5aa-866adcae1111](http://see.stanford.edu/see/courseinfo.aspx?coll=824a47e1-135f-4508-a5aa-866adcae1111)
