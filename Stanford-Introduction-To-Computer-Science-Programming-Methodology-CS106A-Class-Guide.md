@@ -8,7 +8,7 @@ This is a guide for anyone who is interested in learning computer science throug
 * Complete the suggested assignments below on a weekly basis
 
 ## Suggested Assignments Week 1
-* Download and set up Eclipse (the software you will be using): [http://www.stanford.edu/class/cs106a/cgi-bin/software/](http://www.stanford.edu/class/cs106a/cgi-bin/software/)
+* Download and set up Eclipse (the software you will be using): [http://web.stanford.edu/class/cs106a//handouts/eclipse.html](http://web.stanford.edu/class/cs106a//handouts/eclipse.html)
 * Complete watching Lectures 1 and 2 - the first lecture is more about class formalities, so you can probably skip most of it. If you watch it via the "View Now" links instead of YouTube, it'll break it out by sections, so you can skip the more administrative parts of the lectures. Here is the link to the lectures: [http://see.stanford.edu/see/lecturelist.aspx?coll=824a47e1-135f-4508-a5aa-866adcae1111](http://see.stanford.edu/see/lecturelist.aspx?coll=824a47e1-135f-4508-a5aa-866adcae1111)
 * Complete Problems 1 and 2 of the first assignment - make sure to scroll all the way down this page to get to it: [http://see.stanford.edu/see/materials/icspmcs106a/assignments.aspx](http://see.stanford.edu/see/materials/icspmcs106a/assignments.aspx). You should do the assignment distributed after lecture 2 (not the lecture 4 one that is on the top of that page). If you're really stuck, examples of possible solutions for Assignment  1 are located here: [https://github.com/NatashaMurashev/Stanford-CS-106A/blob/master/Assignment1/CollectNewspaperKarel.java](https://github.com/NatashaMurashev/Stanford-CS-106A/blob/master/Assignment1/CollectNewspaperKarel.java)
 
