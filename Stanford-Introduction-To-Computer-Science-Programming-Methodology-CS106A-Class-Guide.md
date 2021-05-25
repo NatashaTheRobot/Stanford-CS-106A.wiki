@@ -3,7 +3,7 @@ This is a guide for anyone who is interested in learning computer science throug
 ## How To Get Started
 * All the course materials are online and free! Here is the link to the course page: [https://see.stanford.edu/Course/CS106A](https://see.stanford.edu/Course/CS106A)
 * Some of the software listed on the course page is not up to date, so if you have a newer computer, make sure to visit the student version of the course page: [http://www.stanford.edu/class/cs106a](http://www.stanford.edu/class/cs106a)
-* Here is the link to the book Karel the Robot book (free!): [http://web.stanford.edu/class/cs106a/resources/karel-the-robot-learns-java.pdf](http://web.stanford.edu/class/cs106a/resources/karel-the-robot-learns-java.pdf)
+* Here is the link to the book Karel the Robot book (free!): [https://cs.stanford.edu/people/eroberts/karel-the-robot-learns-java.pdf](https://cs.stanford.edu/people/eroberts/karel-the-robot-learns-java.pdf)
 * Here is the link to The Art and Science of Java book (not the most recent edition, but free): [http://people.reed.edu/~jerry/121/materials/artsciencejava.pdf](http://people.reed.edu/~jerry/121/materials/artsciencejava.pdf)
 * Complete the suggested assignments below on a weekly basis
 
